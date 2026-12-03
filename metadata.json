@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Royale",
+  "description": "A playful, richly animated tabletop Ludo board game with smooth turn transitions, smart AI bots, tactile dice physics, and finish-line confetti celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
